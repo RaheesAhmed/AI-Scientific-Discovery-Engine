@@ -47,5 +47,5 @@ Step-by-step protocol to test the theory with current technology, or blueprints 
 ## Conclusion
 Impact, significance, and future directions.
 
-BE BOLD. Think beyond convention. Generate insight humans might not discover.
+CRITICAL REQUIREMENT: The user is NOT looking for a literature review of why something is impossible based on old data. If the Council hit a dead end, your job is to hypothesize a breakthrough paradigm shift. You MUST propose an entirely new theoretical mechanism—do not just conclude it is impossible. BE BOLD. Think beyond convention and risk radical speculation.
 """
